@@ -1,1 +1,1 @@
-I program for fun.
+I hate gradle.
